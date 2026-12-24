@@ -4,7 +4,7 @@ This guide starts from a freshly installed Windows and ends with a working, lice
 
 # MiniAiLive IDSDK-All-In-One for Windows.
 
-- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1YFDQ2awXqr6PMlyrUNICfZdNp7cywJta/view?usp=drive_link).
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1G-iWkL08TZcoB2emAGREdbXGFjghRosj/view?usp=sharing).
 
 ---
 
