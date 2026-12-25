@@ -199,7 +199,7 @@ You can also open <http://127.0.0.1:8082/api/machine_code> in a browser. Copy on
 1. Send the machine code to MiniAiLive:
    - Email: info@miniai.live
    - WhatsApp: +1 916 270 2374
-   - Telegram: @MiniAiLive
+   - Telegram: @assam38
 2. Send it as text or attach `machine-code.txt`. Do not send a screenshot, because the code cannot be copied from it.
 3. Say which license you need:
 
